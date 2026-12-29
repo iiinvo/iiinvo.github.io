@@ -1,0 +1,10 @@
+# databases produced by the sample loader
+*.db
+# python
+__pycache__/
+*.pyc
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
