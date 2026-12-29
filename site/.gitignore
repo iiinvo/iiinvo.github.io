@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+# copied from the repository root by "npm run copy-resume"
+public/Mark-Vincent-Dinson-Resume.pdf

@@ -4,7 +4,7 @@
 
 Tanza, Cavite, Philippines · [mvddinson04@gmail.com](mailto:mvddinson04@gmail.com)
 
-[**Portfolio website**](https://iiinvo.github.io/portfolio/) · [**Resume (PDF)**](Mark-Vincent-Dinson-Resume.pdf)
+[**Portfolio website**](https://iiinvo.github.io/) · [**Resume (PDF)**](Mark-Vincent-Dinson-Resume.pdf)
 
 ---
 
@@ -82,6 +82,19 @@ No dependencies, no framework. Run it:
 cd examples/csv-loader
 python loader.py sample_data/products.csv products
 python test_loader.py
+```
+
+---
+
+## Portfolio website
+
+The site is a static Next.js page with a Three.js model, in [`site/`](site/). A push to `main` publishes it
+through GitHub Actions. To run it locally:
+
+```bash
+cd site
+npm ci
+npm run dev   # then open http://localhost:3000
 ```
 
 ---
