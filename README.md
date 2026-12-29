@@ -2,7 +2,7 @@
 
 **AI Specialist / Software Developer — web systems and data engineering**
 
-Cavite, Philippines · [mvddinson04@gmail.com](mailto:mvddinson04@gmail.com) · +63 921 435 6164
+Tanza, Cavite, Philippines · [mvddinson04@gmail.com](mailto:mvddinson04@gmail.com)
 
 [**Resume (PDF)**](Mark-Vincent-Dinson-Resume.pdf)
 
