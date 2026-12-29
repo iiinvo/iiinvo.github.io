@@ -4,7 +4,7 @@
 
 Tanza, Cavite, Philippines · [mvddinson04@gmail.com](mailto:mvddinson04@gmail.com)
 
-[**Resume (PDF)**](Mark-Vincent-Dinson-Resume.pdf)
+[**Portfolio website**](https://iiinvo.github.io/portfolio/) · [**Resume (PDF)**](Mark-Vincent-Dinson-Resume.pdf)
 
 ---
 
@@ -50,11 +50,11 @@ All nine systems were built in-house at a **semiconductor manufacturing company*
 | [EMS](projects/ems.md) | Predicts machine failure and maintenance needs | Data engineering + modelling | Python, SQL |
 | [APMS](projects/apms.md) | Decides whether an employee meets a position's requirements | Data collection + engineering | PHP, Oracle |
 | [DataProcess](projects/dataprocess.md) | Config-driven ETL from SAP and IFX into Oracle | Built end to end | Python 3.12, Oracle, SFTP |
-| [LMS](projects/lms.md) | Internal learning platform with onboarding tracks | Feature work | PHP 8.2, Oracle, vLLM |
+| [LMS](projects/lms.md) | Internal learning platform with onboarding tracks | Main developer, team project | PHP 8.2, Oracle, vLLM |
 | [Site Builder](projects/site-builder.md) | Self-service intranet site builder | Feature work | PHP 8.2, Oracle |
 | [Survey System](projects/survey-system.md) | Survey and insight tracking with live results | Built end to end | PHP 8, Oracle, LDAP |
 | [Service Price List](projects/service-price-list.md) | Price catalogue with two-level approval | Built end to end | PHP, Oracle |
-| [SSC](projects/ssc.md) | Site status console for report submission and approval | Feature work | PHP, Oracle |
+| [SSC](projects/ssc.md) | Site status console for report submission and approval | Main developer, team project | PHP, Oracle |
 
 Each page follows the same shape: **the problem → the design → the hard parts → what I would change**.
 

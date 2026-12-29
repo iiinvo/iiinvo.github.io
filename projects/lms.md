@@ -1,6 +1,6 @@
 # LMS — Learning Management System
 
-**Role:** feature development · **Team project** · PHP 8.2, Oracle (OCI8), vanilla JS, self-hosted LLM
+**Role:** main developer · **Team project** · PHP 8.2, Oracle (OCI8), vanilla JS, self-hosted LLM
 
 ## The problem
 
@@ -49,7 +49,7 @@ OpenAI-style API, so employee and course data never leaves the network.
 
 ## My contribution
 
-Feature work within an existing platform built by a team.
+Main developer of the platform, working with a team.
 
 ## What I would change
 

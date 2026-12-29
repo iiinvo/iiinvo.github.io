@@ -1,6 +1,6 @@
 # SSC — Site Status Console
 
-**Role:** feature development · PHP, Oracle
+**Role:** main developer · **Team project** · PHP, Oracle
 
 ## The problem
 
